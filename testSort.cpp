@@ -35,5 +35,17 @@ int main() {
         assert(v == std::vector<int>({ 1 }));
     }
 
+    {
+        std::vector<int> v{ 2, 1 };
+        assert(!v.empty());
+        assert(v.size() == 2);
+
+        sort(v);
+
+        assert(!v.empty());
+        assert(v.size() == 2);
+        assert(v == std::vector<int>({ 1, 2 }));
+    }
+
     return 0;
 }
